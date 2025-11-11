@@ -1,0 +1,260 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    block-size: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.site-header {
+    position: relative;
+    background-color: #d62828; /* rojo apetecible para pizza */
+    color: #fff;
+}
+
+.site-header .container{
+    display: flex;
+    width: 100%;
+    height: 12vh;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header .container img{
+    height: 5em;
+}
+
+.site-header .logo {
+    font-size: 2rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-header .container .site-nav {
+    display: flex;
+    align-items: end;
+    height: 70%;
+}
+
+.site-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.site-nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    background: url('https://images.unsplash.com/photo-1601924582973-6d1d5b6a4f82?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    color: #000000;
+    text-align: center;
+    padding: 120;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #fff;
+    color: #d62828;
+}
+
+.btn-primary:hover {
+    background-color: #f8f9fa;
+    color: #a41623;
+}
+
+/* Ofertas */
+.offers {
+    background-color: #f4f4f4;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.offers h2 {
+    color: #d62828;
+    margin-bottom: 40px;
+}
+
+.offer-items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.offer-item {
+    background-color: #fff;
+    display: flex;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 25em;
+}
+
+.offer-item div{
+    padding: 1em;
+}
+
+.offer-item img{
+    width: 10em;
+    border-radius: 10px 0 0 10px;
+}
+
+.offer-item div h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.offer-item div .price {
+    font-size: 1.4rem;
+    color: #d62828;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Menú */
+.menu {
+    padding: 60px 0;
+    text-align: center;
+    background-image: url("/imgs/fondo-menu.jpeg");
+    object-fit: cover;
+}
+
+.menu h2 {
+    color: #FFFFFF;
+    margin-bottom: 40px;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    background-color: rgba(155, 24, 24, 0.43);
+    backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 8px 32px rgba(135, 31, 31, 0.37);
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    animation: float 3s ease-in-out infinite;
+    cursor: pointer;
+}
+
+.menu-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    scale: 1.1;
+    box-shadow: 0 12px 40px rgba(135, 31, 31, 0.5);
+}
+
+.menu-item img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.menu-item div {
+    padding: 15px;
+}
+
+.menu-item div h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.menu-item div p {
+    color: #f0f0f0;
+    font-size: 0.9rem;
+}
+
+.menu-item div .price {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Ubicación */
+.location {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.location h2 {
+    color: #d62828;
+    margin-bottom: 20px;
+}
+
+.location .map {
+    margin-top: 20px;
+    /* Puedes darle un height o estilo al iframe si lo usas */
+}
+
+/* Contacto */
+.contact {
+    background-color: #f4f4f4;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #d62828;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
